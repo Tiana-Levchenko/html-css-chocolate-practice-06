@@ -1,5 +1,15 @@
 .ingredients {
-  padding-top: 120px;
+  padding-top: 80px;
+}
+@media only screen and (min-width: 768px) {
+  .ingredients {
+    padding-top: 100px;
+  }
+}
+@media only screen and (min-width: 1168px) {
+  .ingredients {
+    padding-top: 120px;
+  }
 }
 
 .ingredients-title {
@@ -7,15 +17,37 @@
 
 .ingredients-list {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 32px;
 }
+@media only screen and (min-width: 768px) {
+  .ingredients-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
 .ingredients-item {
-  width: calc((100% - 32px * 3) / 4);
   position: relative;
-  padding: 28px 24px;
+  padding: 32px 28px 28px;
   border-radius: 15px;
 }
+@media only screen and (max-width: 767.98px) {
+  .ingredients-item:nth-last-child(-n + 3) {
+    display: none;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .ingredients-item {
+    width: calc((100% - 32px) / 2);
+  }
+}
+@media only screen and (min-width: 1168px) {
+  .ingredients-item {
+    padding: 28px 24px;
+    width: calc((100% - 32px * 3) / 4);
+  }
+}
+
 .ingredients-item:nth-child(2n) {
   background-color: #fff;
   border: 1px solid #fd9222;
@@ -48,7 +80,15 @@
 }
 
 .ingredients-ill {
-  margin-bottom: 36px;
+  margin: 0 auto 16px;
+}
+@media only screen and (min-width: 1168px) {
+  .ingredients-ill {
+    width: 212px;
+    height: 160px;
+
+    margin: 0 auto 36px;
+  }
 }
 .ingredients-caption {
   font-size: inherit;
